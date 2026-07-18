@@ -1,0 +1,6 @@
+{
+  "name": "DocuAssist",
+  "description": "A smart mobile document assistant with client-side vector search and Gemini-powered question answering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Group to center the 66dp graphic within the 108dp bounds -->
+    <group>
+        <!-- The Document Sheet -->
+        <path
+            android:fillColor="#F1F5F9"
+            android:pathData="M36,24 h24 l14,14 v42 c0,3.3 -2.7,6 -6,6 h-32 c-3.3,0 -6,-2.7 -6,-6 v-50 c0,-3.3 2.7,-6 6,-6 z" />
+        
+        <!-- Document Fold Corner -->
+        <path
+            android:fillColor="#CBD5E1"
+            android:pathData="M60,24 v14 h14 L60,24 z" />
+        
+        <!-- Document Inner Lines (Simulating Text Data) -->
+        <path
+            android:strokeColor="#64748B"
+            android:strokeWidth="2.5"
+            android:strokeLineCap="round"
+            android:pathData="M42,46 h24 M42,54 h24 M42,62 h14" />
+        
+        <!-- Semantic Sparkles (vector embedding representations) -->
+        <path
+            android:fillColor="#0D9488"
+            android:pathData="M38,76 l1.5,-3 l3,-1.5 l-3,-1.5 l-1.5,-3 l-1.5,3 l-3,1.5 l3,1.5 z" />
+        <path
+            android:fillColor="#4F46E5"
+            android:pathData="M72,28 l1,-2 l2,-1 l-2,-1 l-1,-2 l-1,2 l-2,1 l2,1 z" />
+
+        <!-- Glowing Search Rim (Magnifying Glass over the document corner) -->
+        <!-- Search Glass Lens Circle -->
+        <path
+            android:strokeColor="#06B6D4"
+            android:strokeWidth="3.5"
+            android:fillColor="#151D30"
+            android:pathData="M 64 64 A 8.5 8.5 0 1 1 63.99 64 Z" />
+            
+        <!-- Search Glass Handle -->
+        <path
+            android:strokeColor="#06B6D4"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round"
+            android:pathData="M70.5,70.5 L80,80" />
+            
+        <!-- Glowing Core Accent inside search lens -->
+        <path
+            android:fillColor="#0D9488"
+            android:pathData="M 64 64 A 3.5 3.5 0 1 1 63.99 64 Z" />
+    </group>
+</vector>
